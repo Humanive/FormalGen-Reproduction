@@ -1,0 +1,127 @@
+{
+  "pass1_euler_bernoulli": {
+    "lean_status": "passed",
+    "lean_theorems": 33,
+    "lean_wall_s": 78.6,
+    "lean_axioms_used": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "simulation": {
+      "slender_L800": {
+        "aspect_ratio": 20.0,
+        "predicted_S_N_per_m": 16566.992509164924,
+        "observed_S_N_per_m": 16498.826850916765,
+        "rel_error": -0.004114546331233648,
+        "mesh_change": 0.0007069747305618046,
+        "status": "passed"
+      },
+      "stubby_L200": {
+        "aspect_ratio": 5.0,
+        "predicted_S_N_per_m": 1060287.5205865551,
+        "observed_S_N_per_m": 937252.7995741123,
+        "rel_error": -0.11603901642111147,
+        "mesh_change": 0.0014030674409623023,
+        "status": "numerical_mismatch"
+      }
+    }
+  },
+  "mutation_edit_receipt": {
+    "kind": "static_path_replacement",
+    "parent_id": "euler_bernoulli_cantilever",
+    "parent_candidate_sha256": "f988d3a0bef7922efc91402d30892213767b1f8326931dd2fb1bac3cf95ee109",
+    "candidate_sha256": "af4984bab08c8958d6ad20253c53a8d7899c0e3e4cf25d47d9e995ebf4feb5f6",
+    "edit_sha256": "8312065520b0ae2741da2cb9974559e696b0e86d449428218b937af9e1d8e331",
+    "replaced": [
+      "f_bending"
+    ],
+    "inserted": [
+      "f_shear_and_bending",
+      "f_timoshenko_assembly"
+    ],
+    "added_objects": [
+      "bending_and_shear_compliance"
+    ],
+    "retained_maps": [
+      "f_section"
+    ],
+    "scope": "Typed structural check. Physical mechanism and added behavior need separate review."
+  },
+  "pass2_timoshenko": {
+    "lean_status": "passed",
+    "lean_theorems": 51,
+    "lean_wall_s": 130.0,
+    "lean_axioms_used": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "simulation": {
+      "slender_L800": {
+        "aspect_ratio": 20.0,
+        "predicted_S_N_per_m": 16405.805470418065,
+        "observed_S_N_per_m": 16498.826850916765,
+        "rel_error": 0.00567002825106222,
+        "mesh_change": 0.0007069747305618046,
+        "status": "passed"
+      },
+      "stubby_L200": {
+        "aspect_ratio": 5.0,
+        "predicted_S_N_per_m": 916252.610254541,
+        "observed_S_N_per_m": 937252.7995741123,
+        "rel_error": 0.022919650197489982,
+        "mesh_change": 0.0014030674409623023,
+        "status": "passed"
+      }
+    }
+  },
+  "fem_details": {
+    "slender_L800": {
+      "length_mm": 800.0,
+      "aspect_ratio_L_over_ro": 20.0,
+      "meshes": [
+        {
+          "label": "coarse_192",
+          "elements": 192,
+          "tip_deflection_mm": 6.056752,
+          "tip_deflection_m": 0.006056752,
+          "stiffness_N_per_m": 16510.499356750945,
+          "stiffness_N_per_mm": 16.510499356750945
+        },
+        {
+          "label": "fine_1024",
+          "elements": 1024,
+          "tip_deflection_mm": 6.061037,
+          "tip_deflection_m": 0.006061037,
+          "stiffness_N_per_m": 16498.826850916765,
+          "stiffness_N_per_mm": 16.498826850916767
+        }
+      ],
+      "mesh_change": 0.0007069747305618046
+    },
+    "stubby_L200": {
+      "length_mm": 200.0,
+      "aspect_ratio_L_over_ro": 5.0,
+      "meshes": [
+        {
+          "label": "coarse_192",
+          "elements": 192,
+          "tip_deflection_mm": 0.1065451,
+          "tip_deflection_m": 0.00010654510000000001,
+          "stiffness_N_per_m": 938569.6761277617,
+          "stiffness_N_per_mm": 938.5696761277618
+        },
+        {
+          "label": "fine_1024",
+          "elements": 1024,
+          "tip_deflection_mm": 0.1066948,
+          "tip_deflection_m": 0.00010669480000000001,
+          "stiffness_N_per_m": 937252.7995741123,
+          "stiffness_N_per_mm": 937.2527995741123
+        }
+      ],
+      "mesh_change": 0.0014030674409623023
+    }
+  }
+}

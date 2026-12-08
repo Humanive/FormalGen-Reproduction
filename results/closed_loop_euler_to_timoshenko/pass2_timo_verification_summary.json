@@ -1,0 +1,32 @@
+{
+  "schema": "formalgen.composition_verification.v2",
+  "representation": "static_maps",
+  "status": "passed",
+  "engine": "Lean 4 plus mathlib only",
+  "candidate_sha256": "af4984bab08c8958d6ad20253c53a8d7899c0e3e4cf25d47d9e995ebf4feb5f6",
+  "reference_sha256": "b25a581430c6f62ee1254b09417dfbc3c1b0ebb12778a8a3042d0e972f08c766",
+  "certificate_source_sha256": "3deb1cb083bf3db61a61b06af3e33579f6ca10c84de7daf701bc3c2dae0e8d97",
+  "theorem_count": 51,
+  "audited_declaration_count": 82,
+  "unproved_theorems": [],
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "obligations": [
+    {
+      "kind": "Lean",
+      "subject": "complete mathematical contract",
+      "status": "passed",
+      "method": "Lean kernel",
+      "detail": "Domains, dimensions, admissible arrows, identities, associativity and composition"
+    },
+    {
+      "kind": "source_identity",
+      "subject": "input bundle",
+      "status": "passed",
+      "method": "SHA256"
+    }
+  ]
+}

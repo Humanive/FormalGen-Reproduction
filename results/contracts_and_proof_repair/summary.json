@@ -1,0 +1,45 @@
+[
+  {
+    "case": "valid",
+    "status": "passed",
+    "kernel_returncode": 0,
+    "unproved": []
+  },
+  {
+    "case": "wrong_dimension",
+    "status": "failed",
+    "kernel_returncode": 1,
+    "unproved": [
+      "LeanStaticComposition.units_0",
+      "LeanStaticComposition.candidate_equals_reference",
+      "LeanStaticComposition.family_commutes"
+    ]
+  },
+  {
+    "case": "negative_travel",
+    "status": "failed",
+    "kernel_returncode": 1,
+    "unproved": [
+      "LeanStaticComposition.preserves_map_1",
+      "LeanStaticComposition.nonempty_O3",
+      "LeanStaticComposition.candidate_equals_reference",
+      "LeanStaticComposition.candidate_family_value",
+      "LeanStaticComposition.family_commutes"
+    ]
+  },
+  {
+    "case": "wrong_gain",
+    "status": "failed",
+    "kernel_returncode": 1,
+    "unproved": [
+      "LeanStaticComposition.candidate_equals_reference",
+      "LeanStaticComposition.family_commutes"
+    ]
+  },
+  {
+    "case": "disconnected",
+    "status": "blocked",
+    "kernel_returncode": null,
+    "unproved": []
+  }
+]

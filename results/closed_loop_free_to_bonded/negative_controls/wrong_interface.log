@@ -1,0 +1,9 @@
+results/closed_loop_free_to_bonded/negative_controls/wrong_interface.lean:68:18: error: application type mismatch
+  wall Law.free fun x => State.aligned
+argument
+  fun x => State.aligned
+has type
+  ℚ → State : Type
+but is expected to have type
+  State : Type
+wall Law.free (sorryAx State true) : OuterWall

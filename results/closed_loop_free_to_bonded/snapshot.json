@@ -1,0 +1,47 @@
+{
+  "source": "Supplementary Methods Eq. 1, Moulton fixed-light specialization",
+  "L_m": 0.4,
+  "R_m": 0.01,
+  "U": 0.4,
+  "Q": 0.2,
+  "eta": 1,
+  "beta": 1,
+  "b0": 0,
+  "theta0": 0,
+  "z_light_m": 0.8,
+  "t_end": 1.5,
+  "n_intervals": [
+    80,
+    160,
+    320
+  ],
+  "states": [
+    {
+      "light_x_m": 0.0,
+      "angles_rad": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stroke_m": 0.0,
+      "required_m": 0.0004,
+      "admitted": false,
+      "outputs": null
+    },
+    {
+      "light_x_m": 0.8,
+      "angles_rad": [
+        0.44646768995973185,
+        0.44635412350534925,
+        0.4462971155336043
+      ],
+      "stroke_m": 0.0008925942310672086,
+      "required_m": 0.0004,
+      "admitted": true,
+      "outputs": {
+        "B_g_D": 6049.03081501978,
+        "B_g_A": 14882.37889852435
+      }
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "upstream_repo": "https://github.com/lamm-mit/FormalGen",
+  "upstream_commit": "84c9d2a565a9c4be022d13d3ca33522b044030e4",
+  "upstream_license": "Apache-2.0",
+  "paper": {
+    "title": "FormalGen: Agentic formalization and verification of physical mechanisms for compositional design",
+    "authors": [
+      "Lee Marom",
+      "Markus J. Buehler"
+    ],
+    "arxiv": "https://arxiv.org/abs/2611.41809",
+    "license": "CC BY-NC-ND 4.0 (not vendored in this repository; see scripts/fetch_sources.sh)",
+    "pdf_sha256": "dd2c9b316df7535c65541bea7dc37bd2ed91b80ad0b477b7f60553cfd8ff174f",
+    "html_sha256": "e02d438e8ca8b25ec73cfd987883fa1e052860d33f4d96916332af23c31c1acf"
+  },
+  "toolchain": {
+    "os": "Linux-5.15.0-139-generic-x86_64-with-glibc2.31",
+    "python": "3.11.18",
+    "lean": "Lean (version 4.12.0, x86_64-unknown-linux-gnu, commit dc2533473114, Release)",
+    "lake": "Lake version 5.0.0-dc25334 (Lean version 4.12.0)",
+    "mathlib_commit": "809c3fb3b5c8f5d7dace56e200b426187516535a",
+    "calculix": "CalculiX 2.23",
+    "effort_a_packages": {
+      "formalgen": "0.1.0.dev0",
+      "sympy": "1.14.0",
+      "numpy": "2.4.6",
+      "matplotlib": "3.11.2",
+      "networkx": "3.6.1",
+      "z3-solver": "5.5.0.0",
+      "jax": "0.10.2",
+      "openai": "3.66.0"
+    },
+    "effort_b_lockfile": "requirements.lock (upstream exact pins: z3-solver 5.1.0.0, openai 3.13.0)",
+    "local_llm_effort_a": "dengcao/Qwen3-30B-A3B-Instruct-2507:latest via local Ollama"
+  },
+  "external_sources_verified_not_vendored": [
+    {
+      "name": "Moulton, Oliveri & Goriely (2020) PNAS 117(51):32226-32237",
+      "url": "https://ora.ox.ac.uk/objects/uuid:cdb036b7-a4bd-4ea5-8b71-24a6d7e2896f/files/sx346d4595",
+      "license": "Oxford repository copy; consult original terms",
+      "sha256": "19faeeffa945edf45357de446a9f07666cc98a0739d3f0dc3a598cdda652f6ac",
+      "note": "Byte-for-byte SHA-256 match with upstream plant_phototropism primary source record."
+    },
+    {
+      "name": "Her & Lin (2010) Sensors 10:719-733",
+      "url": "https://mdpi-res.com/d_attachment/sensors/sensors-10-00719/article_deploy/sensors-10-00719.pdf",
+      "license": "CC BY 3.0",
+      "sha256": "bc49e61aa57a0e355e709c00bca497da7e0b2bb9c53cbeb4722b11e66d1fc095",
+      "note": "Verified Eq. 3 lamina stiffness rotation formulas (including FormalGen's correction of the missing plus sign in Qbar_12)."
+    },
+    {
+      "name": "Wegst (2011) JMBBM 4(5):744-755",
+      "doi": "10.1016/j.jmbbm.2011.02.013",
+      "note": "Paywalled; traced via FormalGen Supplementary Eq. 2 and released bamboo_radial_gradient certificates."
+    },
+    {
+      "name": "Sato, Inoue & Shima (2017) PLOS ONE 12(5):e0175029",
+      "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0175029&type=printable",
+      "license": "CC BY 4.0",
+      "note": "Inspected open-access Ref. [31]; noted pdftotext math-glyph remapping (= -> 1/4) illustrating why FormalGen uploads raw PDFs alongside pdftotext."
+    }
+  ],
+  "corpora_metadata_counts": {
+    "bioinspired.csv": {
+      "rows": 1360,
+      "record_ids": 1362,
+      "unique_record_ids": 1362,
+      "sha256": "ed248568d4447d2babe5f2e93cb0fd7a16aed76926f4b331dbf8376e1654cdbb"
+    },
+    "physics.csv": {
+      "rows": 863,
+      "record_ids": 863,
+      "unique_record_ids": 863,
+      "sha256": "4652d6c8b1644a9db3dccac030d857f6109e8ad9c38f07cfd5938219b47bdef2"
+    }
+  },
+  "openai_api_key_used": false
+}

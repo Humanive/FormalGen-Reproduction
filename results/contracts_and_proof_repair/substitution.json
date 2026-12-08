@@ -1,0 +1,24 @@
+{
+  "kind": "static_component_substitution",
+  "parent_id": "tendon",
+  "parent_candidate_sha256": "26924e0647cbf4fcbe2dd325a34208eb6b69b19b280e60001f47cc85dd35e364",
+  "candidate_sha256": "c1d1c2328200e79ba3fe69e00fbeaf587c0208aa24f5c30650bf206a6b7ecc03",
+  "edit_sha256": "2f29844790791c880dca30e25e8d80af33053f62f097240438815d03773ffdce",
+  "replaced": [
+    "transmit"
+  ],
+  "inserted": [
+    "transmit"
+  ],
+  "added_objects": [],
+  "retained_maps": [
+    "slide"
+  ],
+  "scope": "Declared typed substitution. Changed laws, dependent domains, restoration and behavior require source review and full Lean verification.",
+  "changed_records": {
+    "objects": [],
+    "maps": [],
+    "params": [],
+    "conditions": []
+  }
+}

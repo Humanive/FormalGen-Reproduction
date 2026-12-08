@@ -1,0 +1,12 @@
+[
+  {
+    "law": "bonded",
+    "source": "bonded.lean",
+    "sha256": "c802b204dad0186f179b4a9c011d050dfd694aa17c3d6e9506ba6ac67516c2e7",
+    "input_type": "Endpoint.State",
+    "output_unit": "N m\u00b2 after multiplication by \u03c0",
+    "scope": "Fixed geometry/material point, pure bending, prescribed orientations",
+    "comparison": "bonded-feedback.json",
+    "parent_model_sha256": "c15a239bca1976c07fce7c2564c6533d102186861ec523e6b0f872a4ca365314"
+  }
+]

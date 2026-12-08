@@ -1,0 +1,24 @@
+{
+  "candidate_sha256": "c15a239bca1976c07fce7c2564c6533d102186861ec523e6b0f872a4ca365314",
+  "certificate_sha256": "3c45d025394d28afc77f68856288d46cd659b15b447abd0b8de88dc775ac52fa",
+  "comparison": {
+    "outer_modulus": {
+      "before": 3971995926.680245,
+      "after": 10750000000.0,
+      "difference": 6778004073.319756,
+      "ratio": 2.7064478912959875
+    },
+    "bending_rigidity": {
+      "before": 6049.03081501978,
+      "after": 14882.37889852435,
+      "difference": 8833.34808350457,
+      "ratio": 2.460291467117561
+    },
+    "beam_stiffness": {
+      "before": 35443.53993175651,
+      "after": 87201.43885854109,
+      "difference": 51757.89892678458,
+      "ratio": 2.4602914671175613
+    }
+  }
+}

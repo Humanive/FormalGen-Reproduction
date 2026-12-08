@@ -1,0 +1,16 @@
+# Portable Python 3.11 dependencies for FormalGen reproduction scripts.
+# For exact pinned upstream benchmark versions, use requirements.lock.
+openai>=3.13.0
+sympy>=1.14.0
+numpy>=2.2.0
+scipy>=1.15.0
+matplotlib>=3.10.0
+networkx>=3.4.0
+z3-solver>=5.1.0.0
+jax>=0.6.0
+Pillow>=11.0.0
+beautifulsoup4>=4.13.0
+nbformat>=5.10.0
+nbclient>=0.10.0
+nbconvert>=7.16.0
+ipykernel>=6.29.0

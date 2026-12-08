@@ -1,0 +1,160 @@
+{
+  "calculix_version": "This is Version 2.23",
+  "analytical_composition": {
+    "B_g_D_Nm2": 6049.03081501978,
+    "B_g_A_Nm2": 14882.37889852435,
+    "ratio": 2.460291467117561
+  },
+  "live_protocol_384": {
+    "diagonal_status": "numerical_mismatch",
+    "aligned_status": "numerical_mismatch",
+    "B_g_D_Nm2": 6048.828,
+    "B_g_A_Nm2": 14835.836000000001,
+    "ratio": 2.4526794281470723,
+    "ratio_rel_error": -0.003093958204637759
+  },
+  "mesh_convergence": [
+    {
+      "label": "m1_64",
+      "elements": 64,
+      "grid": [
+        8,
+        2,
+        4
+      ],
+      "diagonal": {
+        "moment_Nmm": 144651.9,
+        "B_Nm2": 5786.076,
+        "expected_B_Nm2": 6049.03081501978,
+        "rel_error": -0.043470569593869746
+      },
+      "aligned": {
+        "moment_Nmm": 363999.7,
+        "B_Nm2": 14559.988000000001,
+        "expected_B_Nm2": 14882.37889852435,
+        "rel_error": -0.0216625917618799
+      },
+      "ratio": 2.516383815214318,
+      "ratio_rel_error": 0.022799066227089826
+    },
+    {
+      "label": "m2_384",
+      "elements": 384,
+      "grid": [
+        12,
+        4,
+        8
+      ],
+      "diagonal": {
+        "moment_Nmm": 151220.7,
+        "B_Nm2": 6048.828,
+        "expected_B_Nm2": 6049.03081501978,
+        "rel_error": -3.352851489457631e-05
+      },
+      "aligned": {
+        "moment_Nmm": 370895.9,
+        "B_Nm2": 14835.836000000001,
+        "expected_B_Nm2": 14882.37889852435,
+        "rel_error": -0.0031273829837086264
+      },
+      "ratio": 2.4526794281470723,
+      "ratio_rel_error": -0.003093958204637759
+    },
+    {
+      "label": "m3_1536",
+      "elements": 1536,
+      "grid": [
+        16,
+        6,
+        16
+      ],
+      "diagonal": {
+        "moment_Nmm": 151960.5,
+        "B_Nm2": 6078.42,
+        "expected_B_Nm2": 6049.03081501978,
+        "rel_error": 0.004858494836436744
+      },
+      "aligned": {
+        "moment_Nmm": 372143.7,
+        "B_Nm2": 14885.748000000001,
+        "expected_B_Nm2": 14882.37889852435,
+        "rel_error": 0.0002263819177448223
+      },
+      "ratio": 2.448950220616542,
+      "ratio_rel_error": -0.004609716634227157
+    },
+    {
+      "label": "m4_3456",
+      "elements": 3456,
+      "grid": [
+        24,
+        6,
+        24
+      ],
+      "diagonal": {
+        "moment_Nmm": 151973.9,
+        "B_Nm2": 6078.956,
+        "expected_B_Nm2": 6049.03081501978,
+        "rel_error": 0.0049471040725923565
+      },
+      "aligned": {
+        "moment_Nmm": 372181.7,
+        "B_Nm2": 14887.268,
+        "expected_B_Nm2": 14882.37889852435,
+        "rel_error": 0.0003285161269570569
+      },
+      "ratio": 2.448984332178091,
+      "ratio_rel_error": -0.004595851788535055
+    }
+  ],
+  "angle_sweep": [
+    {
+      "angle_deg": 0.0,
+      "B_fem_Nm2": 14885.748000000001,
+      "B_law_Nm2": 14882.378898524355,
+      "rel_error_vs_law": 0.00022638191774437821,
+      "ratio_to_53_law": 2.460848432618098,
+      "matched_coupling_mismatch": 0.0
+    },
+    {
+      "angle_deg": 16.2,
+      "B_fem_Nm2": 13260.652,
+      "B_law_Nm2": 13271.853304774784,
+      "rel_error_vs_law": -0.0008439894954802574,
+      "ratio_to_53_law": 2.192194486276003,
+      "matched_coupling_mismatch": 0.12938481922594244
+    },
+    {
+      "angle_deg": 18.1,
+      "B_fem_Nm2": 12891.64,
+      "B_law_Nm2": 12900.489438459756,
+      "rel_error_vs_law": -0.0006859769547482575,
+      "ratio_to_53_law": 2.131190994760678,
+      "matched_coupling_mismatch": 0.15041583702332384
+    },
+    {
+      "angle_deg": 30.0,
+      "B_fem_Nm2": 10205.14,
+      "B_law_Nm2": 10177.979574868701,
+      "rel_error_vs_law": 0.0026685478126093898,
+      "ratio_to_53_law": 1.6870702616790405,
+      "matched_coupling_mismatch": 0.21392405063291145
+    },
+    {
+      "angle_deg": 45.0,
+      "B_fem_Nm2": 7164.652,
+      "B_law_Nm2": 7127.604775377578,
+      "rel_error_vs_law": 0.0051977102813558496,
+      "ratio_to_53_law": 1.1844297407462574,
+      "matched_coupling_mismatch": 0.09891304347826103
+    },
+    {
+      "angle_deg": 53.13,
+      "B_fem_Nm2": 6078.42,
+      "B_law_Nm2": 6049.030815019777,
+      "rel_error_vs_law": 0.004858494836437188,
+      "ratio_to_53_law": 1.0048584948364367,
+      "matched_coupling_mismatch": -1.182766158346067e-16
+    }
+  ]
+}

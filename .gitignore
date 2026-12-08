@@ -1,0 +1,16 @@
+.venv/
+.work/
+.calculix-env/
+.lake_formalgen/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+.env.*
+*.pdf
+*.tar.bz2
+*.tar.zst
+*.deb
+.DS_Store

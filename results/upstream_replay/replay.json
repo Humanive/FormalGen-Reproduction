@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "certificates": [
+    {
+      "file": "examples/compositions/bamboo_radial_gradient/certificate.lean",
+      "source_sha256": "d61951956acc27d034e31192d0ec106cf30b4494d41ab85f37a0357d8d9cd012",
+      "passed": true,
+      "declarations": 145
+    },
+    {
+      "file": "examples/compositions/bamboo_radial_gradient/static_supplement/radial_certificate.lean",
+      "source_sha256": "09dd5d783b1057ffcbd8dde0bfa81a12e218d5f8f0a5981f8cc34d7abbb955c9",
+      "passed": true,
+      "declarations": 58
+    },
+    {
+      "file": "examples/compositions/plant_phototropism/certificate.lean",
+      "source_sha256": "c14b6cf711afd10e4225d41f1444348fc7b4f8452de4f99d3dfe5b032db93932",
+      "passed": true,
+      "declarations": 212
+    },
+    {
+      "file": "examples/sunflower_bamboo/certificate.lean",
+      "source_sha256": "3fa1af9bfb633d2684e61239c2b3fc523ef067fc0a78e776372a8e44633cb9dc",
+      "passed": true,
+      "declarations": 283
+    }
+  ],
+  "wall_s": 2904.0530956089497
+}

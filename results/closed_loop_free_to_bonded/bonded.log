@@ -1,0 +1,6 @@
+'Endpoint.matched' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Endpoint.preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Endpoint.reference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Endpoint.ordering' depends on axioms: [propext, Classical.choice, Quot.sound]
+"22689695/11784"
+"113693/24"

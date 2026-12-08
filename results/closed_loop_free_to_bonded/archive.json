@@ -1,0 +1,73 @@
+{
+  "status": "passed",
+  "rows": [
+    {
+      "file": "solver/flax_diagonal_coarse.dat",
+      "sha256": "42afc9aaa546b93baa9bce4be457f7990b84a2d39d61ead377cb33128aa2894c",
+      "mesh": "coarse",
+      "output": "B_g_D",
+      "observed": 6049.5,
+      "expected": 6049.03081501978,
+      "relative_error": 7.756366177780194e-05,
+      "passed": true
+    },
+    {
+      "file": "solver/flax_aligned_coarse.dat",
+      "sha256": "70d24acfcc9b92a05573fee842472a8ee58b728bee4cd2713afa25f8a68d48f5",
+      "mesh": "coarse",
+      "output": "B_g_A",
+      "observed": 14840.983999999999,
+      "expected": 14882.37889852435,
+      "relative_error": -0.0027814705435604825,
+      "passed": true
+    },
+    {
+      "file": "solver/flax_diagonal_medium.dat",
+      "sha256": "dd7293efcb3abeff71d1d8018c37f9cf4c35374030ea3cbdbd2ed6bcea0ae532",
+      "mesh": "medium",
+      "output": "B_g_D",
+      "observed": 6078.896,
+      "expected": 6049.03081501978,
+      "relative_error": 0.00493718512824648,
+      "passed": true
+    },
+    {
+      "file": "solver/flax_aligned_medium.dat",
+      "sha256": "a27e57a43e9bccd6f7f6ea263a9356ca4b3d976bea58cae9e2a6800bfad7d53e",
+      "mesh": "medium",
+      "output": "B_g_A",
+      "observed": 14887.36,
+      "expected": 14882.37889852435,
+      "relative_error": 0.00033469793435680906,
+      "passed": true
+    },
+    {
+      "file": "solver/flax_diagonal_fine.dat",
+      "sha256": "45f72286f9559a1f713462a598b3647074bfba27bd4722e797bcb92a962e0be8",
+      "mesh": "fine",
+      "output": "B_g_D",
+      "observed": 6090.2480000000005,
+      "expected": 6049.03081501978,
+      "relative_error": 0.006813849398465299,
+      "passed": true
+    },
+    {
+      "file": "solver/flax_aligned_fine.dat",
+      "sha256": "87b5759ebe83e49c92646b40903dd2712ce48308e966313c1c69158f1d64cf7d",
+      "mesh": "fine",
+      "output": "B_g_A",
+      "observed": 14903.384,
+      "expected": 14882.37889852435,
+      "relative_error": 0.0014114075188431663,
+      "passed": true
+    }
+  ],
+  "mesh_changes": {
+    "B_g_D": 0.0018674443517376904,
+    "B_g_A": 0.0010763493325880447
+  },
+  "ratio_errors": {
+    "bending_rigidity": -0.005365879584244726
+  },
+  "fresh_solver_run": false
+}

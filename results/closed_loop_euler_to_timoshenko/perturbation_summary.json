@@ -1,0 +1,48 @@
+{
+  "total_maps": 3,
+  "rejected": 3,
+  "target_preserves_failed": 0,
+  "cross_map_preserves_failures": 0,
+  "candidate_eq_ref_failed": 3,
+  "rows": [
+    {
+      "map_index": 0,
+      "map_name": "f_section",
+      "status": "failed",
+      "target_preserves_failed": false,
+      "other_preserves_failed": [],
+      "candidate_equals_reference_failed": true,
+      "unproved_theorems": [
+        "LeanStaticComposition.candidate_equals_reference",
+        "LeanStaticComposition.family_commutes"
+      ],
+      "wall_s": 234.27
+    },
+    {
+      "map_index": 1,
+      "map_name": "f_shear_and_bending",
+      "status": "failed",
+      "target_preserves_failed": false,
+      "other_preserves_failed": [],
+      "candidate_equals_reference_failed": true,
+      "unproved_theorems": [
+        "LeanStaticComposition.candidate_equals_reference",
+        "LeanStaticComposition.family_commutes"
+      ],
+      "wall_s": 248.77
+    },
+    {
+      "map_index": 2,
+      "map_name": "f_timoshenko_assembly",
+      "status": "failed",
+      "target_preserves_failed": false,
+      "other_preserves_failed": [],
+      "candidate_equals_reference_failed": true,
+      "unproved_theorems": [
+        "LeanStaticComposition.candidate_equals_reference",
+        "LeanStaticComposition.family_commutes"
+      ],
+      "wall_s": 228.25
+    }
+  ]
+}

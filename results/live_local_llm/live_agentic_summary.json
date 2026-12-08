@@ -1,0 +1,75 @@
+{
+  "llm_model": "dengcao/Qwen3-30B-A3B-Instruct-2507:latest (local Ollama, num_ctx=32768, temp=0.05, seed=42)",
+  "adapter": "scripts/shear_and_llm/local_responses_adapter.py",
+  "note": "Executed unmodified upstream formalgen.composition.run and formalgen.simulation.test against a local 30B non-reasoning open-weights model (distinct from the paper's proprietary gpt-6-astra endpoint).",
+  "trials": [
+    {
+      "id": "compose_study_v1",
+      "entry_point": "formalgen.composition.run",
+      "outcome": "crashed_upstream_bug",
+      "wall_s": 39.8,
+      "finding": "REFERENCE succeeded; uncaught KeyError at formalgen/composition.py:420 (sources[row['source_id']]) before evidence_errors() could return diagnostics."
+    },
+    {
+      "id": "compose_study_v2",
+      "entry_point": "formalgen.composition.run",
+      "outcome": "crashed_upstream_assert",
+      "wall_s": 29.1,
+      "finding": "REFERENCE and REFERENCE_LINKS completed; hard assert at formalgen/composition.py:443 crashed when 30B model placed 'PDF PAGE 1' instead of evidence dict keys."
+    },
+    {
+      "id": "simulation_calculix_v2",
+      "entry_point": "formalgen.simulation.test (calculix)",
+      "outcome": "test_failed",
+      "wall_s": 166.7,
+      "expected": {
+        "delta": 0.006036098582448181,
+        "S_eff": 16566.992509164924
+      },
+      "finding": "PLAN succeeded; Attempt 1 SyntaxError auto-repaired on Attempt 2; Attempt 2-3 omitted C3D20R mid-edge nodes and swallowed ccx stdout (*ERROR), returning empty meshes."
+    },
+    {
+      "id": "simulation_jax_v2",
+      "entry_point": "formalgen.simulation.test (jax)",
+      "outcome": "test_failed",
+      "wall_s": 96.5,
+      "expected": {
+        "delta": 0.00010914020749389116,
+        "S_eff": 916252.610254541
+      },
+      "finding": "PLAN succeeded; Attempt 1 IndentationError auto-repaired; Attempts 2-3 hit JAX JitTracer dynamic shape error on N."
+    },
+    {
+      "id": "simulation_jax_v3",
+      "entry_point": "formalgen.simulation.test (jax eager)",
+      "outcome": "numerical_mismatch (misclassified script bug!)",
+      "wall_s": 51.3,
+      "expected": {
+        "delta": 0.00010914020749389116,
+        "S_eff": 916252.610254541
+      },
+      "observed_coarse_16": {
+        "delta": 0.0011860933714510716,
+        "S_eff": 84310.39444867615
+      },
+      "observed_fine_64": {
+        "delta": 0.004744373485804181,
+        "S_eff": 21077.598612169502
+      },
+      "mesh_change_delta": 3.0,
+      "target_stage_assigned_by_upstream": "composition",
+      "finding": "Attempt 1 exited 0 but omitted 1/L and w-phi coupling in K_e (delta scaled 4.000x from N=16 to N=64, +300% mesh change). Upstream formalgen/simulation.py:115-119 exited the repair loop and misrouted this non-convergent FEM script to target_stage='composition' as a physical numerical_mismatch."
+    },
+    {
+      "id": "simulation_jax_ad_v5",
+      "entry_point": "formalgen.simulation.test (jax.hessian)",
+      "outcome": "test_failed",
+      "wall_s": 152.0,
+      "expected": {
+        "delta": 0.00010914020749389116,
+        "S_eff": 916252.610254541
+      },
+      "finding": "Attempt 1 hit JitTracer because simulation.py:90 omits user suggestions from SCRIPT payload; Attempts 2-3 hit NaN from singular matrix before BC slicing."
+    }
+  ]
+}

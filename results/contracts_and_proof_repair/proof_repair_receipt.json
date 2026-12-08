@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "candidate_sha256": "26924e0647cbf4fcbe2dd325a34208eb6b69b19b280e60001f47cc85dd35e364",
+  "reference_sha256": "9c943767ebbec46bdd29e47802f0a5b0ce2b44af9ce4d61eab21b047d8c76e58",
+  "proof_repair": {
+    "original_source_sha256": "3f6f4f032fabc23da55a032990b21f09cd04e15c9deee43428cdd25f4f30a464",
+    "response_sha256": "6893f7287e434adf34213b034d21c5fda89925b7862c68b67911efc6a6c9cd5f",
+    "preserved_theorems": [
+      "LeanStaticComposition.family_commutes"
+    ],
+    "definitions_byte_preserved": true,
+    "theorem_statement_byte_preserved": true,
+    "theorem_statements_byte_preserved": {
+      "LeanStaticComposition.family_commutes": true
+    },
+    "theorem_statements_sha256": {
+      "LeanStaticComposition.family_commutes": "ec72d13130411adfa746310d66298ef81a3f08ffdf0e3eb29f95a89f4e54ac49"
+    },
+    "theorem_statement_sha256": "ec72d13130411adfa746310d66298ef81a3f08ffdf0e3eb29f95a89f4e54ac49"
+  }
+}

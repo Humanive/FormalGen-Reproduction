@@ -1,0 +1,55 @@
+{
+ "mechanisms": 2,
+ "current_compositions": 2,
+ "registered_mutations": 0,
+ "object_instances": 23,
+ "recorded_maps": 14,
+ "recorded_port_wires": 10,
+ "kg_nodes": 141,
+ "kg_node_kinds": {
+  "mechanism": 2,
+  "object": 23,
+  "port": 86,
+  "concept": 16,
+  "map": 14
+ },
+ "kg_facts": 465,
+ "kg_relation_kinds": {
+  "has_object": 23,
+  "has_port": 86,
+  "denotes": 86,
+  "has_source_object": 14,
+  "has_target_object": 14,
+  "enters_expression_for": 114,
+  "reads": 54,
+  "writes": 51,
+  "input_to_relation_writing": 13,
+  "same_declared_field": 10
+ },
+ "canonical_concepts": 16,
+ "directed_concept_relations": 32,
+ "counts": {
+  "two_relation_queries": 21,
+  "kg_port_queries": 6,
+  "kg_interface_pairs": 2,
+  "typed_port_queries": 3,
+  "typed_interface_pairs": 1,
+  "same_concept_queries": 3,
+  "requires_intervening_map": 3,
+  "typed": 3
+ },
+ "mechanism_pairs": {
+  "kg": 1,
+  "typed": 1
+ },
+ "normalization": "Canonical quantity annotations merge field aliases. Labels listed in aliases.json are synonyms. Object and port instances, original labels, roles, domains, units and carrier types remain separate.",
+ "proposal_rule": "A donor output and recipient read input in different mechanisms are proposed when they denote the same concept or their concepts have one directed relation supported by a recorded equation dependency or declared physical relation. Longer paths are excluded. Zero- and two-relation counts are reported for sensitivity.",
+ "composition_screen": "Direct wires require the same canonical quantity, equal SI exponents and equal scalar/history/event carrier type. Standard unit conversions remain explicit. Proposals spanning distinct concepts need an intervening map and are unresolved adapter opportunities.",
+ "scope": "Deterministic knowledge graph extracted from the supplied mechanism records. It compares relation-based proposals with direct interface typing.",
+ "source_sha256": {
+  "benchmark/interfaces/interfaces.json": "3fcab7848d71c1b33465159ca818e5fc790876b823d513128b6b6c0e172dd786",
+  "benchmark/interfaces/models.json": "11362a2362743e628ee039573a4de5e3fbfeff9c92c8711fa1fdc8bb633525a9",
+  "benchmark/interfaces/aliases.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+  "benchmark/connection_screen.py": "43de09f3e77250ec3f4f24d7b5197d90cc18d963d8ed00e7345bab0a7c641daf"
+ }
+}

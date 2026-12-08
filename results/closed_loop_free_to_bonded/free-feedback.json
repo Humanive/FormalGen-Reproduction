@@ -1,0 +1,34 @@
+{
+  "law": "free",
+  "predicted": {
+    "diagonal": 5435.257911564833,
+    "aligned": 14882.378898524346,
+    "ratio": 2.7381182532034893
+  },
+  "observed": {
+    "diagonal": 6097.616,
+    "aligned": 14914.52,
+    "ratio": 2.44595920766411
+  },
+  "errors": {
+    "diagonal": 0.12186323063452775,
+    "aligned": 0.0021596749884416067,
+    "ratio": -0.10670066758350005
+  },
+  "mesh_changes": {
+    "diagonal": [
+      0.0454110868920492,
+      0.006780817705512421,
+      0.0012762231676213265
+    ],
+    "aligned": [
+      0.01894562001012634,
+      0.004439790248422781,
+      0.0008600358724075718
+    ]
+  },
+  "decision": "reject",
+  "physical_validation": false,
+  "next": "bonded",
+  "reason": "Aligned control agrees. Diagonal free-ply compliance neglects the compatible strains of alternating bonded layers in the solver."
+}

@@ -1,0 +1,23 @@
+{
+  "rtol": 0.1,
+  "mesh_rtol": 0.01,
+  "states": [
+    "diagonal",
+    "aligned"
+  ],
+  "meshes": [
+    64,
+    384,
+    1536,
+    4608
+  ],
+  "scale_to_N_m2": 0.04,
+  "models_in_order": [
+    "free",
+    "bonded"
+  ],
+  "seed": null,
+  "accepted_candidate": "c15a239bca1976c07fce7c2564c6533d102186861ec523e6b0f872a4ca365314",
+  "sha256_live_protocol": "1c545a78db7427ad148d0a3727eadb96ea5594d4862890f94cc18da3afac80fc",
+  "solver_sha256": "31be21fc2f0902bd9a05acc2651dbac6dc2a2573dabbf235e39a38cb6f458862"
+}

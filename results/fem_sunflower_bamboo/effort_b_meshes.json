@@ -1,0 +1,190 @@
+{
+  "diagonal": [
+    {
+      "status": "passed",
+      "errors": [],
+      "deck_sha256": "420476ba01392316812ad86784690f837212c2bc51453ef28b71765c240a0ec5",
+      "mesh": {
+        "element": "C3D20R",
+        "elements": 64,
+        "circumferential": 8,
+        "radial": 2,
+        "axial": 4
+      },
+      "returncode": 0,
+      "log_sha256": "1ce91b911216686170a2ba792bb6af3713d1aa7dd81a3289b170e287cc9d2f55",
+      "values": {
+        "reaction_moment_Nmm": 144651.9,
+        "applied_rotation_rad": 0.01
+      },
+      "checks": {
+        "reaction_moment_Nmm": true,
+        "applied_rotation_rad": true
+      },
+      "dat_sha256": "3656e7af684203e6f2fc3458ad13305a7a42484e65bb6e422ea325a0e31a83fb"
+    },
+    {
+      "status": "passed",
+      "errors": [],
+      "deck_sha256": "c66bba88d5b06edf493aed36a2b16d3d32321bc59a0af2e3d726017709239781",
+      "mesh": {
+        "element": "C3D20R",
+        "elements": 384,
+        "circumferential": 12,
+        "radial": 4,
+        "axial": 8
+      },
+      "returncode": 0,
+      "log_sha256": "39e1ec52bbf8884e771f755c02bf6c7459fc9cefe14a6d96a6431a3aed3b0040",
+      "values": {
+        "reaction_moment_Nmm": 151220.7,
+        "applied_rotation_rad": 0.01
+      },
+      "checks": {
+        "reaction_moment_Nmm": true,
+        "applied_rotation_rad": true
+      },
+      "dat_sha256": "f5589987117f396eb41dbcbfc76f9227da22a4cf40e8cd08dbe03365b2346cd2"
+    },
+    {
+      "status": "passed",
+      "errors": [],
+      "deck_sha256": "ad12a0f9bf0708f6ff012049a6e770715da44cbff3f73178e11c07a77ceb56bc",
+      "mesh": {
+        "element": "C3D20R",
+        "elements": 1536,
+        "circumferential": 16,
+        "radial": 8,
+        "axial": 12
+      },
+      "returncode": 0,
+      "log_sha256": "8ec3652e064932f29fb7547f4b91584a5eb90c4a9df1c528935362649bd96593",
+      "values": {
+        "reaction_moment_Nmm": 152246.1,
+        "applied_rotation_rad": 0.01
+      },
+      "checks": {
+        "reaction_moment_Nmm": true,
+        "applied_rotation_rad": true
+      },
+      "dat_sha256": "b2e7fd5a907a3143e7d0fc3d2f1570a0d75d77fb92dcd94a3495e9e7de6def8a"
+    },
+    {
+      "status": "passed",
+      "errors": [],
+      "deck_sha256": "b65eb3c62b091849c91ae65837452e3164ec9c07335cae595a462ab5e4523175",
+      "mesh": {
+        "element": "C3D20R",
+        "elements": 4608,
+        "circumferential": 24,
+        "radial": 12,
+        "axial": 16
+      },
+      "returncode": 0,
+      "log_sha256": "093b032e8a68528e2794ce9063e486e2ed59ad88a5dec3e90baa0ae2c0785dce",
+      "values": {
+        "reaction_moment_Nmm": 152440.4,
+        "applied_rotation_rad": 0.01
+      },
+      "checks": {
+        "reaction_moment_Nmm": true,
+        "applied_rotation_rad": true
+      },
+      "dat_sha256": "cd72fb2683331f863b3d68180bc48a77a6e195019e17b0e36984edb2aaf1467e"
+    }
+  ],
+  "aligned": [
+    {
+      "status": "passed",
+      "errors": [],
+      "deck_sha256": "d3029514e3d79278810a6873eb62d2e638fbbd15911412a27e25baf6bb8b77e3",
+      "mesh": {
+        "element": "C3D20R",
+        "elements": 64,
+        "circumferential": 8,
+        "radial": 2,
+        "axial": 4
+      },
+      "returncode": 0,
+      "log_sha256": "9bfd1aeb79ce3d1518cec646735ec2b76e3f6054483dec0afdc0ccf84618965a",
+      "values": {
+        "reaction_moment_Nmm": 363999.7,
+        "applied_rotation_rad": 0.01
+      },
+      "checks": {
+        "reaction_moment_Nmm": true,
+        "applied_rotation_rad": true
+      },
+      "dat_sha256": "d843b9c423e4c55ccb449118421838df0e3f53364099bc7a05d3bbf856849f42"
+    },
+    {
+      "status": "passed",
+      "errors": [],
+      "deck_sha256": "b154c07b9616e66425da0bf6372b49cee7217d33cdf800e410cd8a77710dcb2c",
+      "mesh": {
+        "element": "C3D20R",
+        "elements": 384,
+        "circumferential": 12,
+        "radial": 4,
+        "axial": 8
+      },
+      "returncode": 0,
+      "log_sha256": "80d8209f6e4febb0245c9eee0432f815a5d75beafdd0fcd417fa0988b97ba934",
+      "values": {
+        "reaction_moment_Nmm": 370895.9,
+        "applied_rotation_rad": 0.01
+      },
+      "checks": {
+        "reaction_moment_Nmm": true,
+        "applied_rotation_rad": true
+      },
+      "dat_sha256": "2686ec4a264ef77a3f1148be1e49f93aa45bc45cae65cf465a303290bd189973"
+    },
+    {
+      "status": "passed",
+      "errors": [],
+      "deck_sha256": "11688b25ea74792d44e1c87ab500035aa0f4b81ab32cca1f8e1d0cd99238f824",
+      "mesh": {
+        "element": "C3D20R",
+        "elements": 1536,
+        "circumferential": 16,
+        "radial": 8,
+        "axial": 12
+      },
+      "returncode": 0,
+      "log_sha256": "ffde12ed778a676ac06552c635d5c83101fd3f76174763a8f983cd231fd62520",
+      "values": {
+        "reaction_moment_Nmm": 372542.6,
+        "applied_rotation_rad": 0.01
+      },
+      "checks": {
+        "reaction_moment_Nmm": true,
+        "applied_rotation_rad": true
+      },
+      "dat_sha256": "e29258c89348f2d195b301aae8e0d875398879f7b2c13f9be4181907a2277977"
+    },
+    {
+      "status": "passed",
+      "errors": [],
+      "deck_sha256": "e92f86767cc986fdc9d2cdd73f02692cbfc4b20fc0deb687064f29f1dfbef555",
+      "mesh": {
+        "element": "C3D20R",
+        "elements": 4608,
+        "circumferential": 24,
+        "radial": 12,
+        "axial": 16
+      },
+      "returncode": 0,
+      "log_sha256": "1af40b6b5655b061f526f67a483cd6ea97f8f621a4b87558cc91108358567059",
+      "values": {
+        "reaction_moment_Nmm": 372863.0,
+        "applied_rotation_rad": 0.01
+      },
+      "checks": {
+        "reaction_moment_Nmm": true,
+        "applied_rotation_rad": true
+      },
+      "dat_sha256": "df142152a75ec39c80feebb91bafb191cbfc0e27d3d6b46df87d877b2e782be1"
+    }
+  ]
+}
